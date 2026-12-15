@@ -4,7 +4,7 @@ Android WebView wrapper for the Sanay3y customer PWA.
 
 - Package: `com.sanay3y.egypt`
 - Minimum Android: API 24
-- Customer app URL: https://vortexpc73-sudo.github.io/sanay3y-admin/app/
+- Customer app URL: https://sanay3yegypt-arch.github.io/sanay3y/app/
 
 ## Build
 
