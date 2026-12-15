@@ -11,7 +11,7 @@ import android.view.ViewGroup
 
 class MainActivity : Activity() {
     private lateinit var webView: WebView
-    private val appUrl = "https://vortexpc73-sudo.github.io/sanay3y-admin/app/"
+    private val appUrl = "https://sanay3yegypt-arch.github.io/sanay3y/app/"
 
     @Suppress("SetJavaScriptEnabled")
     override fun onCreate(savedInstanceState: Bundle?) {
